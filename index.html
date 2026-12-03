@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <title>Portfolio de Thomas</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="Portfolio de Thomas, développeur web et designer. Découvrez mes projets, articles et réalisations en conception d'interfaces, développement web et expérience utilisateur.">
+    <meta name="author" content="Jean-Luc Baby">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords"
+        content="portfolio, développeur web, HTML, CSS, JavaScript, UX, UI, design, développement web">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -en general on gére les boutons avec le js et non avec des liens comme ci dessous-->
+    <nav>
+        <img src="images/logo.png" alt="Logo de Thomas" class="logo">
+        <div id="nav-links">
+            <a class="nav-link" href="index.html">Accueil</a>
+            <a class="nav-link" href="#blog">Blog</a>
+            <a class="nav-link" href="#projets">Portfolio</a>
+            <a class="nav-link" href="#contact">Contact</a>
+            <a class="nav-link" href="#" id="menu-toggle">
+                <img src="images/menu.png" alt="menu">
+            </a>
+        </div>
+    </nav>
+    <header>
+        <div id="header-content">
+            <h1>Hi, je suis Thomas, <br>Graphiste</h1>
+            <p id="subtitle"> Passionné par le code et le design, j’aide les entreprises et les créateurs à
+                développer
+                des sites
+                modernes, performants et adaptés à leurs besoins. Mon objectif est de transformer vos idées en
+                expériences numériques fluides et efficaces.</p>
+            <a href="#" id="button-cv">Télécharger mon CV</a>
+        </div>
+        <div>
+            <img src=" images/photo.png" alt="photo de thomas" class="hero-image">
+        </div>
+    </header>
+    <section id="blog">
+        <div id="blog-content">
+            <h2>Articles récents</h2>
+            <div id="articles">
+                <article class="article-blog">
+                    <h3 class="article-title">Créer un design system à partir de zéro</h3>
+                    <p class="date-catégorie">
+                        <span>12 Feb 2020</span>
+                        <span>|</span>
+                        <span>Design, Pattern</span>
+                    </p>
+                    <p class="article-description">Dans cet article, je partage mon approche pour mettre en place un
+                        design
+                        system clair et
+                        efficace,
+                        afin de garantir la cohérence visuelle d’un projet digital.</p>
+                </article>
+                <article class="article-blog">
+                    <h3 class="article-title">Créer des icônes pixel perfect dans Figma</h3>
+                    <p class="date-catégorie">
+                        <span>12 Feb 2020</span>
+                        <span>|</span>
+                        <span>Figma, Icon Design</span>
+                    </p>
+                    <p class="article-description">Découvrez mes techniques pour concevoir des icônes nettes et
+                        précises dans Figma, adaptées
+                        aussi
+                        bien
+                        au web qu’aux applications mobiles.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section id="projets">
+        <div id="portfolio-content">
+            <h2>Travaux en vedette</h2>
+            <article class="projet">
+                <div class="projet-image-container">
+                    <img src="images/projet1.png" alt="Design de tableaux de bord" class="projet-image">
+                </div>
+                <div class="projet-text">
+                    <h3 class="projet-title">Design de tableaux de bord</h3>
+                    <div class="date-type">
+                        <span class="projet-date">2020</span>
+                        <span class="projet-type">Dashboard</span>
+                    </div>
+                    <p class="projet-description">Un projet de conception d’interface utilisateur pour une
+                        plateforme de gestion. L’objectif était de proposer un tableau de bord intuitif et
+                        esthétique.</p>
+                </div>
+            </article>
+            <article class="projet">
+                <div class="projet-image-container">
+                    <img src="images/projet2.png" alt="Portraits vibrants de 2020" class="projet-image">
+                </div>
+                <div class="projet-text">
+                    <h3 class="projet-title">Portraits vibrants de 2020</h3>
+                    <div class="date-type">
+                        <span class="projet-date">2018</span>
+                        <span class="projet-type">illustration</span>
+                    </div>
+                    <p class="projet-description">Série d’illustrations numériques réalisées avec une palette de
+                        couleurs audacieuses, explorant l’identité et l’émotion à travers le portrait.</p>
+                </div>
+            </article>
+            <article class="projet">
+                <div class="projet-image-container">
+                    <img src="images/projet3.png" alt="36 jours de typographie" class="projet-image">
+                </div>
+                <div class="projet-text">
+                    <h3 class="projet-title">36 jours de typographie</h3>
+                    <div class="date-type">
+                        <span class="projet-date">2018</span>
+                        <span class="projet-type">Typographie</span>
+                    </div>
+                    <p class="projet-description">Un projet créatif consistant à explorer et styliser les caractères
+                        de la typographie malayalam à travers une série de visuels graphiques.</p>
+                </div>
+            </article>
+        </div> <!-- fermeture manquante -->
+    </section>
+    <section id="contact">
+        <h2>Contactez-moi</h2>
+        <div id="contact-content">
+            <div id="contact-info">
+                <h3 class="contact-title">Parlons en</h3>
+                <p id="contact-intro">
+                    Vous avez une grande idée ou un projet à développer et besoin d’aide ? Contactez-moi, je serai
+                    ravi
+                    d’échanger avec vous et de vous accompagner.
+                </p>
+                <h3 class="contact-title">Emails</h3>
+                <p id="contact-email">beebs@gmail.com
+                </p>
+                <h3 class=" contact-title">Socials</h3>
+                <p> <a class="socials-link" href="https://www.instagram.com" target="_blank">Instagram</a></p>
+                <p> <a class="socials-link" href="https://www.x.com" target="_blank">twitter</a></p>
+                <p> <a class="socials-link" href="https://www.facebook.com" target="_blank">facebook</a></p>
+            </div>
+            <form id="contact-form" action="#" method="post">
+                <label for="name">Nom</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="service">Quel service vous intéresse ?</label>
+                <select id="service" name="service" required>
+                    <option value="">Sélectionnez un service</option>
+                    <option value="integration">Intégration</option>
+                    <option value="developpement">Développement</option>
+                    <option value="strategie">Stratégie</option>
+                </select>
+
+                <label for="budget">Budget</label>
+                <select id="budget" name="budget" required>
+                    <option value="">0-500€</option>
+                    <option value="integration">500-2000€</option>
+                    <option value="developpement">2000-10000€</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div id="icons-socials">
+            <div id="footer-logo">
+                <a href="#" target="_blank"><img src="images/fb.png" alt="Logo Facebook"></a>
+                <a href="#" target="_blank"><img src="images/insta.png" alt="Logo Instagram"></a>
+                <a href="#" target="_blank"><img src="images/twitter.png" alt="Logo Twitter"></a>
+                <a href="#" target="_blank"><img src="images/linkedin.png" alt="Logo Linkedin"></a>
+            </div>
+            <p id="copyright"> Copyright © 2024 Thomas. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
