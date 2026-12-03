@@ -1,4 +1,4 @@
-# Portfolio de Thomas (crée par Jean-Luc Baby)
+# Portfolio de Thomas
 
 Bienvenue sur mon portfolio personnel.
 
